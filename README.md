@@ -11,3 +11,8 @@ Weather data: https://climate.weather.gc.ca/
 ##### 2. For the days with the lowest and highest ridership, does temperature or precipitation seem to play a role in the number of trips taken?
 ##### 3. On the coldest day in February 2023, which bike station handled the most trips?
 ##### 4. On the day with the heaviest precipitation in February 2023, which bike station handled the most trips?
+
+##### Data Sources :
+Bike Ride data: https://open.toronto.ca/dataset/private-transportation-companies-vehicle-operating-data/
+
+Weather data: https://climate.weather.gc.ca/
